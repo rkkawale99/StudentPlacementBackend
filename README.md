@@ -144,7 +144,7 @@ src
 - Java 21+
 - Maven 3.9+
 - PostgreSQL 15+
-- VS Code / IntelliJ IDEA / Eclipse
+- VS Code
 
 ---
 
